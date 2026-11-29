@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 118" role="img" aria-labelledby="t d">
+<title id="t">Перезагрузка Про</title><desc id="d">Медицинский центр лазерной косметологии</desc>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e87331"/><stop offset="1" stop-color="#a43a16"/></linearGradient></defs>
+<g fill="none" stroke="url(#a)" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3" d="M35 91c6-18 5-36 1-51-2-8 3-17 12-18 9-1 14 8 12 16-2 8-1 15 3 22 4 8 3 20-2 31M26 60c7-2 14 2 18 9M74 60c-7-2-14 2-18 9"/>
+<path stroke-width="3" d="M525 91c-6-18-5-36-1-51 2-8-3-17-12-18-9-1-14 8-12 16 2 8 1 15-3 22-4 8-3 20 2 31M534 60c-7-2-14 2-18 9M486 60c7-2 14 2 18 9"/>
+</g>
+<g fill="#2b211c" font-family="Nunito,Manrope,Arial,sans-serif" text-anchor="middle">
+<text x="280" y="25" font-size="12" font-weight="750" letter-spacing="3.5">МЕДИЦИНСКИЙ ЦЕНТР</text>
+<text x="280" y="43" font-size="11" font-weight="650" letter-spacing="2.4">ЛАЗЕРНОЙ КОСМЕТОЛОГИИ</text>
+<text x="280" y="86" font-size="38" font-weight="900" letter-spacing=".4">ПЕРЕЗАГРУЗКА <tspan fill="url(#a)" font-weight="800">ПРО</tspan></text>
+</g><path d="M150 101h260" stroke="#e8c9b7"/><circle cx="280" cy="101" r="3.5" fill="#e87331"/></svg>

@@ -75,3 +75,6 @@ body:has(.internal-header) #booking-dialog .close{position:absolute;right:9px;to
 @media(max-width:520px){.site-footer .foot-callout,.site-footer .foot-bottom{display:grid}.site-footer .foot-brand{grid-column:1/-1}.site-footer .foot-actions{gap:6px}.site-footer .foot-group{gap:5px}}
 /* Match the canvas under the footer when its bottom edge briefly lifts. */
 body:has(.site-footer){background-image:linear-gradient(transparent calc(100% - 72px),#2f201a calc(100% - 72px))}
+
+/* v52 brand lockup */
+.top.internal-header .brand img,.site-footer .foot-brand img{filter:none!important;object-fit:contain}.top.internal-header .brand img{width:clamp(190px,18vw,270px);max-height:64px}.site-footer .foot-brand img{width:min(270px,100%)}@media(max-width:760px){.top.internal-header .brand img{width:clamp(160px,46vw,225px);max-height:54px}}
