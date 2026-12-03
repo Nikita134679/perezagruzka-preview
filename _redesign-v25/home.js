@@ -68,6 +68,7 @@ document.addEventListener('click', event => {
     if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) event.target.close();
   }
 });
+if(document.querySelector('#work-cases') && document.querySelector('.works-carousel')) {
 const workCases = JSON.parse(document.querySelector('#work-cases').textContent);
 const works = document.querySelector('.works-carousel');
 const workPair = works.querySelector('.works-pair');
@@ -174,6 +175,7 @@ workPair.addEventListener('pointerup',e=>{
   if(Math.abs(dx)>42 && Math.abs(dx)>Math.abs(dy)*1.4)renderWork(workIndex+(dx<0?1:-1));
 });
 filterWorks('all');
+}
 
 const devices=JSON.parse(document.querySelector('#devices').textContent);
 const deviceButtons=[...document.querySelectorAll('[data-device]')];

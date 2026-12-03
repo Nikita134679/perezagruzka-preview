@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 const CDN='https://nikita134679.github.io/perezagruzka-preview';
-const VERSION='56';
+const VERSION='57';
 const NEW_TEXT='+7 (980) 258-77-15',NEW_TEL='tel:+79802587715';
 const modernPaths=new Set(['/akcii','/ceny','/contacts','/documents','/mistake','/nashi_raboty','/o_nas','/pay','/pico','/privacy','/rassilka','/soglasie','/sps','/uslugi','/uslugi/lazernoe_omolozhenie','/uslugi/udalenie_shramov','/uslugi/udalenie_tatuazha','/uslugi/udalenie_tatuirovok','/vrachi']);
 let path=location.pathname.replace(/\/$/,'')||'/';
@@ -43,7 +43,7 @@ function assetize(d){
  d.querySelectorAll('link[href]').forEach(el=>{const v=el.getAttribute('href');if(v&&(/^\/(?:_|assets\/)/).test(v))el.setAttribute('href',CDN+v)});
  d.querySelectorAll('script[src]').forEach(el=>{const v=el.getAttribute('src');if(v&&v.startsWith('/'))el.setAttribute('src',CDN+v)});
 }
-function patchHome(){patchVisible();const h=document.getElementById('works-title');if(h){const section=h.closest('section');const slot=section&&section.closest('.stack-slot');(slot||section)?.remove()}document.querySelectorAll('a[href="#results"],a[href="/#results"]').forEach(a=>a.closest('li')?.remove())}
+function patchHome(){patchVisible();injectAsset('link',{rel:'stylesheet',href:CDN+'/_redesign-v57/diptych-gallery.css?v='+VERSION});injectAsset('script',{src:CDN+'/_redesign-v57/diptych-gallery.js?v='+VERSION,defer:true})}
 function injectAsset(tag,attrs){const key=(attrs.href||attrs.src||tag).replace(/\W/g,'');if(document.querySelector(`${tag}[data-pzu-key="${key}"]`))return;const el=document.createElement(tag);el.dataset.pzuKey=key;Object.entries(attrs).forEach(([k,v])=>el[k]=v);document.head.appendChild(el)}
 function modernizeLegacy(){
  fetch(CDN+'/uslugi/?shell='+VERSION,{mode:'cors',credentials:'omit',cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.text()}).then(html=>{
