@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 const CDN='https://nikita134679.github.io/perezagruzka-preview';
-const VERSION='58';
+const VERSION='59';
 const NEW_TEXT='+7 (980) 258-77-15',NEW_TEL='tel:+79802587715';
 const modernPaths=new Set(['/akcii','/ceny','/contacts','/documents','/mistake','/nashi_raboty','/o_nas','/pay','/pico','/privacy','/rassilka','/soglasie','/sps','/uslugi','/uslugi/lazernoe_omolozhenie','/uslugi/udalenie_shramov','/uslugi/udalenie_tatuazha','/uslugi/udalenie_tatuirovok','/vrachi']);
 let path=location.pathname.replace(/\/$/,'')||'/';

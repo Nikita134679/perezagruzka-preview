@@ -4,10 +4,6 @@
   document.addEventListener('click', e => { if(menu.open && !menu.contains(e.target)) menu.open=false; });
   document.addEventListener('keydown', e => { if(menu.open && e.key==='Escape'){menu.open=false;menu.querySelector('summary').focus();} });
  }
- document.querySelectorAll('.compare input').forEach(input=>{
-  const render=()=>{input.parentElement.style.setProperty('--cut',input.value+'%'); input.setAttribute('aria-valuetext',input.value+' процентов');};
-  input.addEventListener('input',render); render();
- });
  document.querySelectorAll('[data-filter-grid]').forEach(scope=>{
   const controls=[...scope.querySelectorAll('[data-choice]')], cases=[...scope.querySelectorAll('[data-category]')];
   const apply=(key,update)=>{
